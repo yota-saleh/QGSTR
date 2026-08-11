@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "MSVD",
+    "model": "M1 Static Baseline",
+    "loss": 3.909347157670727,
+    "top1_all": 0.2914457545303474,
+    "top3_all": 0.464271583445438,
+    "top1_known_or_invocab": 0.31064439946018896,
+    "top3_known_or_invocab": 0.4948549257759784,
+    "oov_rate": 0.0
+  },
+  {
+    "dataset": "MSRVTT",
+    "model": "M1 Static Baseline",
+    "loss": 3.8319789796062356,
+    "top1_all": 0.3480571664695573,
+    "top3_all": 0.5166640543736909,
+    "top1_known_or_invocab": 0.3567131049388125,
+    "top3_known_or_invocab": 0.5295131283039809,
+    "oov_rate": 0.024265826933215544
+  },
+  {
+    "dataset": "MSVD",
+    "model": "M2 No Routing",
+    "loss": 3.096429763828652,
+    "top1_all": 0.48318430007121943,
+    "top3_all": 0.64469415209306,
+    "top1_known_or_invocab": 0.5150134952766532,
+    "top3_known_or_invocab": 0.6871626180836707,
+    "oov_rate": 0.0
+  },
+  {
+    "dataset": "MSRVTT",
+    "model": "M2 No Routing",
+    "loss": 3.0513115342125943,
+    "top1_all": 0.46036676593379977,
+    "top3_all": 0.6383779085507474,
+    "top1_known_or_invocab": 0.4718157656473612,
+    "top3_known_or_invocab": 0.6542539209673179,
+    "oov_rate": 0.024265826933215544
+  },
+  {
+    "dataset": "MSVD",
+    "model": "M3 QGSTR",
+    "loss": 2.7692067731655445,
+    "top1_all": 0.5394476537152805,
+    "top3_all": 0.6971591358708554,
+    "top1_known_or_invocab": 0.5749831309041835,
+    "top3_known_or_invocab": 0.7430836707152496,
+    "oov_rate": 0.0
+  },
+  {
+    "dataset": "MSRVTT",
+    "model": "M3 QGSTR",
+    "loss": 3.147989625129446,
+    "top1_all": 0.4577734714523874,
+    "top3_all": 0.6347586953733917,
+    "top1_known_or_invocab": 0.4691579777446771,
+    "top3_known_or_invocab": 0.6505447004877479,
+    "oov_rate": 0.024265826933215544
+  }
+]

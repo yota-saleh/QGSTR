@@ -1,0 +1,7 @@
+# Do not list torch here. The HPC server provides its own CUDA/PyTorch build.
+# Install these with the same Python environment that already imports torch.
+decord
+transformers==4.41.2
+tqdm
+matplotlib
+numpy

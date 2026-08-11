@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Private data and model artifacts
+datasets/raw/
+datasets/processed/
+data/
+checkpoints/**
+!checkpoints/README.md
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.h5
+
+# Experiment dumps and logs
+runs/
+wandb/
+logs/
+outputs/
+graphs/
+*.zip
+
+# Local/private configuration
+.env
+*.secret
+local_config.*
