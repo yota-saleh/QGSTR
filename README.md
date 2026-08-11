@@ -2,7 +2,7 @@
 
 Public research summary for QGSTR video question answering experiments on MSVD-QA and MSRVTT-QA.
 
-This repository contains the architecture overview, public dataset links, sanitized experiment configuration examples, final evaluation metrics, and result figures for three evaluated models:
+This repository contains the architecture overview, public dataset links, sanitized experiment configuration examples, short illustrative code samples, final evaluation metrics, and result figures for three evaluated models:
 
 - **M1 Static Baseline**: uniform temporal aggregation without cross-attention or context.
 - **M2 No Routing**: cross-attention and context with mean temporal aggregation.
@@ -44,13 +44,22 @@ QGSTR/
 |   |-- msvd.yaml
 |   `-- msrvtt.yaml
 |-- preprocessing/
-|   `-- README.md
+|   |-- README.md
+|   |-- build_context_sample.py
+|   |-- build_vocab_sample.py
+|   `-- split_dataset_sample.py
 |-- datasets/
 |   `-- README.md
 |-- models/
-|   `-- README.md
+|   |-- README.md
+|   |-- cross_attention_sample.py
+|   |-- qgstr_sample.py
+|   `-- router_sample.py
 |-- training/
-|   `-- README.md
+|   |-- README.md
+|   |-- evaluate_sample.py
+|   |-- inference_sample.py
+|   `-- train_sample.py
 |-- utils/
 |   `-- README.md
 |-- checkpoints/
@@ -82,6 +91,8 @@ For research-control and storage reasons, this public repository does not contai
 - Answer vocabulary files
 - Checkpoints, model weights, or optimizer states
 - Full notebooks or private experiment logs
+
+The Python files in `models/`, `training/`, and `preprocessing/` are short public samples that document the main tensor flow and project design. They are not drop-in replacements for the full experimental code.
 
 ## Requirements
 
