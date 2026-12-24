@@ -7,7 +7,7 @@
     "top3_all": 0.464271583445438,
     "top1_known_or_invocab": 0.31064439946018896,
     "top3_known_or_invocab": 0.4948549257759784,
-    "oov_rate": 0.0
+    "oov_rate": 0.06180264303236538
   },
   {
     "dataset": "MSRVTT",
@@ -27,7 +27,7 @@
     "top3_all": 0.64469415209306,
     "top1_known_or_invocab": 0.5150134952766532,
     "top3_known_or_invocab": 0.6871626180836707,
-    "oov_rate": 0.0
+    "oov_rate": 0.06180264303236538
   },
   {
     "dataset": "MSRVTT",
@@ -47,7 +47,7 @@
     "top3_all": 0.6971591358708554,
     "top1_known_or_invocab": 0.5749831309041835,
     "top3_known_or_invocab": 0.7430836707152496,
-    "oov_rate": 0.0
+    "oov_rate": 0.06180264303236538
   },
   {
     "dataset": "MSRVTT",
