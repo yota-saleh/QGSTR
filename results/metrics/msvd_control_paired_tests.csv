@@ -1,0 +1,6 @@
+comparison,top1_difference_points,ci95_low,ci95_high,b_first_correct_only,c_second_correct_only,mcnemar_exact_p
+M3c - M2,5.04,3.87,6.22,1223,586,1.3e-51
+Fixed-last - M2,0.68,-0.35,1.73,803,717,0.029
+M3c - Fixed-last,4.36,3.36,5.39,1119,568,1.3e-41
+M3c - M3 (original),-0.59,-1.46,0.28,644,718,0.048
+Fixed-last - M3 (original),-4.95,-5.96,-3.95,595,1220,1.5e-49

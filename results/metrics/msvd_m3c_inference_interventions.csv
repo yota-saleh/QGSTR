@@ -1,0 +1,10 @@
+condition,n,top1_%,top3_%,delta_top1_vs_original_pp,orig_right_cond_wrong,orig_wrong_cond_right,mcnemar_p,same_prediction_as_original_%,selection_pattern_changed_%,top_weight_segment_changed_%,last_segment_selected_%,last_segment_top_weight_%,mean_routing_entropy
+original,12637,53.36,69.32,0.0,0,0,,100.0,0.0,0.0,100.0,99.64,0.00047033683599096354
+router_q_within,12637,53.36,69.32,0.0,0,0,,100.0,0.41,0.0,100.0,99.64,0.0004757468035676722
+router_q_cross,12637,53.36,69.32,0.0,0,0,,100.0,0.41,0.0,100.0,99.64,0.0004737970974666941
+router_q_empty,12637,53.36,69.32,0.0,0,0,,100.0,0.31,0.0,100.0,99.64,0.0005675779485781309
+fixed_last,12637,53.36,69.32,0.0,0,0,,100.0,100.0,0.36,100.0,100.0,0.0
+uniform_all,12637,53.38,69.29,0.02,4,7,0.548828125,99.62,100.0,100.0,100.0,0.0,1.3862943649291992
+random_k,12637,53.4,69.31,0.04,3,8,0.2265625,99.62,82.8,99.94,50.46,0.0,0.6931471824645996
+reverse_frames,12637,53.71,69.31,0.35,70,114,0.0014563008113307359,96.44,15.43,0.14,100.0,99.5,0.0014714267287607298
+router_q_within (only questions with a different same-video question),12637,53.36,69.32,0.0,0,0,,100.0,0.41,0.0,100.0,99.64,0.0004757468035676722

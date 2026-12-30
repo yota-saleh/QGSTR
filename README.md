@@ -27,6 +27,21 @@ The PDF version is available at [docs/architecture.pdf](docs/architecture.pdf).
 | MSVD | M3 QGSTR | 2.7692 | 53.94% | 69.72% | 57.50% | 74.31% |
 | MSRVTT | M3 QGSTR | 3.1480 | 45.78% | 63.48% | 46.92% | 65.05% |
 
+## MSVD-QA Training-Time Controls
+
+Two further MSVD-QA runs use the M3 code with one continuous 20-epoch cosine schedule (the schedule of M2) and seed 42. **M3c** is the full model; the **fixed-last control** replaces the router by the final segment token and is trained with cross-entropy alone. The original M3 run followed a restarted learning-rate schedule (five-epoch schedule, then extended to 20 epochs).
+
+| Model | Schedule | Top-1 All | Top-3 All | Top-1 In-Vocab | Top-3 In-Vocab | Selected Epoch |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| M2 No Routing (original) | continuous | 48.32% | 64.47% | 51.50% | 68.72% | 15 |
+| M3 QGSTR (original) | restarted | 53.94% | 69.72% | 57.50% | 74.31% | 18 |
+| M3c QGSTR | continuous | 53.36% | 69.33% | 56.87% | 73.90% | 13 |
+| Fixed-last control | continuous | 49.00% | 65.08% | 52.23% | 69.37% | 13 |
+
+Paired differences in top-1 accuracy (video-clustered bootstrap intervals, exact McNemar tests) are in `results/metrics/msvd_control_paired_tests.csv`, and the per-epoch histories are in `results/histories/msvd_m3c_continuous_schedule.csv` and `results/histories/msvd_fixed_last_control.csv`. Inference-time interventions on the original M3 and on M3c checkpoints are summarised in `results/metrics/msvd_m3_inference_interventions.csv` and `results/metrics/msvd_m3c_inference_interventions.csv`, with the within-video decomposition of routing-score variance in the matching `*_score_variance.csv` files.
+
+![MSVD-QA control validation curves](results/figures/msvd_control_validation_curves.png)
+
 ## Result Figures
 
 ![Final model comparison](results/figures/final_model_comparison.png)

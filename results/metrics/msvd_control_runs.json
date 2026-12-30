@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "MSVD",
+    "model": "M3c QGSTR (continuous schedule)",
+    "lr_schedule": "continuous",
+    "seed": 42,
+    "selected_epoch": 13,
+    "best_val_top1_all": 0.515994668443852,
+    "loss": 2.76526386365004,
+    "top1_all": 0.5335918335047876,
+    "top3_all": 0.6932816332990425,
+    "top1_known_or_invocab": 0.5687415654520918,
+    "top3_known_or_invocab": 0.738950742240216
+  },
+  {
+    "dataset": "MSVD",
+    "model": "Fixed-last control",
+    "lr_schedule": "continuous",
+    "seed": 42,
+    "selected_epoch": 13,
+    "best_val_top1_all": 0.46951016327890704,
+    "loss": 3.0147235468784466,
+    "top1_all": 0.48998971274827885,
+    "top3_all": 0.6507873704201946,
+    "top1_known_or_invocab": 0.5222672064777328,
+    "top3_known_or_invocab": 0.6936572199730094
+  }
+]
